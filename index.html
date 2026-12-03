@@ -217,13 +217,13 @@ const JAMIA_VERIFIED_DONATIONS = [
 ];
 (function renderJamiaFund(){
   const donors = [...JAMIA_VERIFIED_DONATIONS]
-  {name : "zain raza " , amount : ₹1 } [... PAYMENT VERIFIED BY BANK]
+  {name : "zain raza " , amount : ₹1 } [... PAYMENT VERIFIED BY BANK] upload in server
   ];
     .filter(x => x && Number.isFinite(Number(x.amount)) && Number(x.amount) > 0)
     .sort((a,b) => Number(b.amount) - Number(a.amount));
   const raised = donors.reduce((sum,x) => sum + Number(x.amount), 0);
-  const remaining = Math.max(0, JAMIA_FUND_TARGET - raised);
-  const percent = Math.min(100, (raised / JAMIA_FUND_TARGET) * 100);
+  const remaining = Math.max(0, JAMIA_FUND_TARGET - ₹1 raised);
+  const percent = Math.min(1, (raised / JAMIA_FUND_TARGET) * 100);
   const money = n => '₹' + Math.round(n).toLocaleString('en-IN');
   const set = (id,value) => { const el=document.getElementById(id); if(el) el.textContent=value; };
   set('fundRaised', money(raised));
