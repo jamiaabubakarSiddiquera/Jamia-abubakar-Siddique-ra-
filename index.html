@@ -211,16 +211,14 @@ function restoreBackup(){const f=backupFile.files[0];if(!f){alert('Select a JSON
 
 try{setLang(localStorage.getItem('jamiaLang')||'hi')}catch(e){setLang('hi')}
 
-// Construction fund figures: update this list only after the Jamia office verifies each donation.
-// Use "Anonymous Donor" unless the donor has agreed to publish their name.
+
 const JAMIA_FUND_TARGET = 500000;
 const JAMIA_VERIFIED_DONATIONS = [
-  // Example format (uncomment and edit after verification):
-  // { name: "Anonymous Donor", amount: 1000 }
 ];
 (function renderJamiaFund(){
   const donors = [...JAMIA_VERIFIED_DONATIONS]
   {name : "zain raza " , amount : ₹1 }
+  ];
     .filter(x => x && Number.isFinite(Number(x.amount)) && Number(x.amount) > 0)
     .sort((a,b) => Number(b.amount) - Number(a.amount));
   const raised = donors.reduce((sum,x) => sum + Number(x.amount), 0);
