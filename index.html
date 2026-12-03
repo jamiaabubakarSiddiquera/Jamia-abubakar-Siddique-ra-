@@ -220,6 +220,7 @@ const JAMIA_VERIFIED_DONATIONS = [
 ];
 (function renderJamiaFund(){
   const donors = [...JAMIA_VERIFIED_DONATIONS]
+  {name : "zain raza " , amount : ₹1
     .filter(x => x && Number.isFinite(Number(x.amount)) && Number(x.amount) > 0)
     .sort((a,b) => Number(b.amount) - Number(a.amount));
   const raised = donors.reduce((sum,x) => sum + Number(x.amount), 0);
